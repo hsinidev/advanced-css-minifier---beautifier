@@ -9,7 +9,7 @@ A professional, high-performance web application designed to optimize CSS styles
 
 ## 🚀 Live Demo
 
-<a href="https://doodax.com" target="_blank"><strong>View Live Application (doodax.com)</strong></a>
+<a href="https://doodax.com/tools/advanced-css-minifier-&-beautifier/index.html" target="_blank"><strong>View Live Application (doodax.com)</strong></a>
 
 ## Key Features
 
