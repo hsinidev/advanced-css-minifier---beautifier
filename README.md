@@ -1,18 +1,22 @@
 <div align="center">
-# 🚀 Advanced Css Minifier Beautifier
-### *Modern, High-Performance JavaScript Solution & Developer Suite*
 
-<p align="center">
-  [![Architect](https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white)](https://hsini.dev)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hsini.dev)
-  [![Language](https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge)](https://github.com/hsinidev)
-  [![Framework](https://img.shields.io/badge/Framework-JavaScript-6366f1?style=for-the-badge)](https://github.com/hsinidev)
-  [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=180&section=header&text=Advanced%20Css%20Minifier%20Be&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38" width="100%" style="max-width: 100%; border-radius: 12px; margin-bottom: 20px;" alt="Advanced Css Minifier Beautifier Header Banner" />
+
+  <h1>🚀 Advanced Css Minifier Beautifier</h1>
+  <p><em>Modern, High-Performance JavaScript Solution & Developer Suite</em></p>
+
+  <p align="center">
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white" alt="Architect: Hsini Mohamed" /></a>
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio: hsini.dev" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge" alt="Language: TypeScript" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Framework-JavaScript-6366f1?style=for-the-badge" alt="Framework: JavaScript" /></a>
+    <a href="https://github.com/hsinidev/advanced-css-minifier---beautifier"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License: MIT" /></a>
+  </p>
 
 </div>
 
 ---
+
 ## 🌟 Executive Overview
 
 **Advanced Css Minifier Beautifier** is a production-grade **TypeScript** platform engineered for high reliability, clean architectural separation, and frictionless developer workflow.
@@ -25,6 +29,7 @@
 - **Production Ready**: Built-in error resilience, validation, and structured logging.
 
 ---
+
 ## 🏗️ Architecture & Technology Stack
 
 - **Primary Language**: `TypeScript`
@@ -32,97 +37,6 @@
 - **Design Pattern**: Modular Clean Architecture / Domain-Driven Design
 - **License**: MIT Open Source Attribution
 
-## 📖 Deep-Dive Technical Documentation
-
-# Advanced CSS Minifier & Beautifier
-
-
-
-## 🚀 Live Demo
-
-<a href="https://doodax.com/tools/advanced-css-minifier-&-beautifier/index.html" target="_blank"><strong>View Live Application (doodax.com)</strong></a>
-
-## Key Features
-
-- **Immersive UX**: Stunning animated galaxy background with glassmorphism UI design.
-- **Dual-Mode Processing**:
-  - **Minify**: Advanced compression algorithms to reduce file size (removes whitespace, comments, redundant chars).
-  - **Beautify**: Intelligent formatting with customizable indentation (2, 4, or 8 spaces).
-- **Client-Side Privacy**: All processing happens locally in the browser. No code is sent to servers.
-- **SEO Optimized**: Features comprehensive Schema.org structured data, meta tags, and semantic HTML.
-- **Responsive & Mobile-First**: Fully optimized for all device sizes.
-
-## Project Structure
-
-The project follows a scalable component-based architecture:
-
-```
-/
-├── public/                 # Static assets
-│   ├── favicon.svg         # App Icon
-│   ├── robots.txt          # SEO Crawler Directives
-│   └── sitemap.xml         # SEO Sitemap
-├── src/
-│   ├── components/         # React Components
-│   │   ├── ControlPanel.tsx # Buttons and Settings
-│   │   ├── EditorPanel.tsx  # Text Areas with Syntax logic
-│   │   ├── Footer.tsx       # Credits and Links
-│   │   ├── Header.tsx       # Navigation and Modals
-│   │   ├── Modal.tsx        # Reusable Pop-up Wrapper
-│   │   └── SeoArticle.tsx   # Expandable SEO Content Content
-│   ├── services/           # Logic Layer
-│   │   └── cssProcessor.ts  # Minification/Beautification Algorithms
-│   ├── App.tsx             # Main Layout & State
-│   ├── index.tsx           # Entry Point
-│   └── index.html          # HTML Template & Global CSS
-└── README.md               # Documentation
-```
-
-## Getting Started
-
-1.  **Clone the repository:**
-    ```bash
-    git clone https://github.com/hsinidev/css-tool.git
-    cd css-tool
-    ```
-
-2.  **Install dependencies:**
-    ```bash
-    npm install
-    ```
-
-3.  **Run development server:**
-    ```bash
-    npm run dev
-    ```
-
-4.  **Build for production:**
-    ```bash
-    npm run build
-    ```
-
-## SEO & Performance
-
-This application is built with core web vitals in mind:
-- **LCP (Largest Contentful Paint)**: Optimized via lightweight assets.
-- **SEO**: Includes full JSON-LD Schema for `WebApplication`, `Article`, and `FAQPage`.
-- **Accessibility**: ARIA labels and semantic HTML used throughout.
-
-
-**HSINI MOHAMED**
-- Website: [doodax.com](https://doodax.com)
-- GitHub: [github.com/hsinidev](https://github.com/hsinidev)
-- Email: hsini.web@gmail.com
-
-
-
----
-
-<div align="center">
-  <strong>Powered by HSINI MOHAMED</strong>
-</div>
-
----
 ## 🚀 Quick Start & Installation
 
 ### 1. Clone the Repository
